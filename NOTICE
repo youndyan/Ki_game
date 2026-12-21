@@ -1,0 +1,38 @@
+ki_game — T5AI-Core game console firmware
+Copyright (c) 2026 zhifan
+
+This product includes third-party components. Their licenses and attributions
+are listed below. The main application source code is licensed under the MIT
+License (see LICENSE); third-party components keep their own licenses.
+
+-------------------------------------------------------------------------------
+Fonts (include/font_cn12.h, include/font_cn16.h, include/font8x8.h)
+-------------------------------------------------------------------------------
+  * GNU Unifont 18.x — (c) 1998-2026 Roman Czyborra, Paul Hardy,
+    Qianqian Fang et al. Dual-licensed GPL-2.0-with-font-exception / SIL OFL 1.1.
+    Embedded here under the SIL Open Font License 1.1.
+  * Fusion Pixel fonts — SIL Open Font License 1.1.
+  * Ark Pixel / Galmuri fonts — SIL Open Font License 1.1.
+
+  Full license texts and a component table are in third_party/fonts/.
+  See third_party/fonts/NOTICE.md for details.
+
+-------------------------------------------------------------------------------
+Sound effect samples (src/kg_sfx_data.c, include/kg_sfx_data.h)
+-------------------------------------------------------------------------------
+  The short MP3 alert samples in kg_sfx_data.c were adapted from the
+  Tuya Open SDK's tuya_t5_pocket example assets. They remain the property
+  of their respective copyright holders and are included here for
+  demonstration purposes. If you intend to redistribute commercially,
+  replace them with your own licensed audio or verify the upstream license.
+
+  The capture sound (src/kg_sfx_capture.c) is a synthesized PCM/WAV clip
+  generated for this project and carries no third-party asset.
+
+-------------------------------------------------------------------------------
+SDK / platform
+-------------------------------------------------------------------------------
+  This application is built on TuyaOpenSDK and Beken T5AI (BK7258) platform.
+  The SDK, toolchain, BoT stack, AI audio components and vendor libraries are
+  NOT included in this repository and are subject to their own licenses.
+  You must obtain them separately from Tuya.

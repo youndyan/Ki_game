@@ -1,0 +1,18 @@
+{
+  "name": "ki-game-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Paste ASR text from ki-game board into the focused input field (serial + BLE)",
+  "scripts": {
+    "start": "node bridge.js",
+    "serial": "node bridge.js --transport=serial",
+    "ble": "node bridge.js --transport=ble",
+    "scan": "node bridge.js --scan",
+    "scan:ble": "node bridge.js --scan",
+    "bind:ble": "node bridge.js --resolve-bind",
+    "start:ble": "node bridge.js --transport=ble"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+menu "configure app (ki_game)"
+
+rsource "../tuya.ai/ai_components/Kconfig"
+
+endmenu

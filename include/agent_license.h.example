@@ -1,0 +1,32 @@
+/**
+ * @file agent_license.h
+ * @brief LOCAL credentials template for ki_game.
+ *
+ * COPY THIS FILE to `agent_license.h` and fill in your own Tuya credentials.
+ * The real `agent_license.h` is gitignored and MUST NEVER be committed.
+ *
+ * These values are used for Tuya cloud provisioning (BLE/AP netcfg) and
+ * cloud ASR / LLM. Get them from https://platform.tuya.com (Tuya IoT Platform):
+ *   TUYA_PRODUCT_ID      Product ID (PID) of your created device product
+ *   TUYA_OPENSDK_UUID    Device UUID issued for your device
+ *   TUYA_OPENSDK_AUTHKEY Device auth key (32 chars)
+ *
+ * Without valid credentials the app still builds and all OFFLINE features
+ * (games, local SFX, UI) work; only cloud provisioning / voice chat fail.
+ */
+#ifndef __KI_GAME_AGENT_LICENSE_H__
+#define __KI_GAME_AGENT_LICENSE_H__
+
+#ifndef TUYA_PRODUCT_ID
+#define TUYA_PRODUCT_ID      "YOUR_PRODUCT_ID"
+#endif
+
+#ifndef TUYA_OPENSDK_UUID
+#define TUYA_OPENSDK_UUID    "YOUR_DEVICE_UUID"
+#endif
+
+#ifndef TUYA_OPENSDK_AUTHKEY
+#define TUYA_OPENSDK_AUTHKEY "YOUR_DEVICE_AUTHKEY_32CHARS"
+#endif
+
+#endif /* __KI_GAME_AGENT_LICENSE_H__ */
